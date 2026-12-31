@@ -30,7 +30,7 @@ Quiet Keys lives in your menu bar and plays a realistic switch sound for every k
 
 ## Features
 
-**Current release:** version **1.0.2**, build **3** — see [CHANGELOG](CHANGELOG.md) for per-build notes
+**Current release:** version **1.0.3**, build **4** — see [CHANGELOG](CHANGELOG.md) for per-build notes
 
 ### Sound
 
