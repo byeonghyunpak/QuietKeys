@@ -187,15 +187,13 @@ struct SettingsButton: View {
 private struct SettingsButton14: View {
     let title: String
     let icon: String
-    @Environment(\.openSettings) private var openSettings
-
     var body: some View {
-        Button {
-            NSApp.activate(ignoringOtherApps: true)
-            openSettings()
-        } label: {
+        SettingsLink {
             Label(title, systemImage: icon)
         }
+        .simultaneousGesture(TapGesture().onEnded {
+            NSApp.activate(ignoringOtherApps: true)
+        })
     }
 }
 
